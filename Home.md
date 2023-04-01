@@ -1,6 +1,6 @@
 Welcome to the Group6-project wiki!
 
-# ### Week 1 
+# Week 1 
 During the first week, we all shared ours ideas about different project 
 topics including library, hospital, ticket booking, and online food delivery systems. After 
 thorough discussions, we decided to focus on developing an online food delivery system. We agreed to meet weekly to discuss 
