@@ -1,1 +1,6 @@
-This is the Wiki of Blerta Shabani.
+# Week 2 
+At our recent group meeting, the structure of our web page was a major topic of discussion. It was agreed upon that the web page would have five primary user categories, namely Customers, Chefs, Admin, Dietitians, and Deliverers. Each member of the group was assigned the task of developing at least one user interface.
+My specific role in the project was to oversee the development of the front-end and codebase for the Customers user interface, along with Griselda. The Customers interface is designed to allow users to place food orders via the website, as well as leave reviews and rate meals. Upon successful login using their registered email and password, the customers will be able to navigate through the menu options and select items of their preference.
+
+# Week 1 
+During the initial week of our group meeting, various project ideas were discussed, including the development of ticket booking systems, online food delivery services, libraries, and hospitals. I shared my thoughts on creating either a hospital project or an online food delivery system, while the majority of the group favored the latter. To commence the project, a consensus was reached among the members to utilize technologies such as HTML, CSS, JS, PHP, and MySql Workbench, which were considered familiar and feasible for the team's capabilities.
