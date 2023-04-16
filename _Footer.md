@@ -1,2 +1,3 @@
-**### ## # # Week 1 **## # ### 
+**# Week 1 **
+
 Many project ideas were discussed during the first week of our group meeting, including the development of online food delivery services, libraries, and hospitals as well as ticket hotel bookings. I discussed my ideas for either a travel agency system or an online food delivery system, choosing the latter as the group's preference. The team decided to start the project by using technologies like HTML, CSS, JavaScript, PHP, and MySql Workbench since they were well-known and practical for the team's skills.
