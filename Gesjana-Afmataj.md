@@ -1,5 +1,5 @@
 
-#Week 2
+# Week 2
 
 At our second group meeting, the structure of our website was a major topic of discussion. It was agreed that the website would have five main categories of users, namely Customers, Chefs, Administrators, Nutritionists, Distributors and chat with AI. Each team member was assigned the task of developing at least one user interface. Everyone has the task of doing the front-end and back-end part for each user. My specific role in the project was to oversee the development of the ADMIN User page.
 I planned the functionality and design of the admin panel. I considered what features the dashboard should have, such as order management, customer management, restaurant management, and analytics. I sketched out a rough design for the layout and user interface.
