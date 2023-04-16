@@ -1,7 +1,10 @@
-#Week 2 
+
+#Week 2
+
 At our second group meeting, the structure of our website was a major topic of discussion. It was agreed that the website would have five main categories of users, namely Customers, Chefs, Administrators, Nutritionists, Distributors and chat with AI. Each team member was assigned the task of developing at least one user interface. Everyone has the task of doing the front-end and back-end part for each user. My specific role in the project was to oversee the development of the ADMIN User page.
 I planned the functionality and design of the admin panel. I considered what features the dashboard should have, such as order management, customer management, restaurant management, and analytics. I sketched out a rough design for the layout and user interface.
 I created a development environment. I would need a web server, PHP and a database management system like MySQL as well as technologies like CSS, HTML and JS for the front-end and to do everything functional in the user interface.
 
 # Week 1
+
 Many project ideas were discussed during the first week of our group meeting, including the development of online food delivery services, libraries, and hospitals as well as ticket hotel bookings. I discussed my ideas for either a travel agency project or an online food delivery system, choosing the latter as the group's preference. The team decided to start the project by using technologies like HTML, CSS, JavaScript, PHP, and MySql Workbench since they were well-known and practical for the team's skills.
