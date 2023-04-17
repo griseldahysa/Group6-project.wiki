@@ -1,4 +1,6 @@
-This is the Wiki of Eldi Qevani.
+# Week 2
+We held discussions regarding distinct user categories for our food delivery service during week two. We all agreed that the site should have a simple and user-friendly interface. Furthermore, we explored various ideas to increase the project's dynamism. We allocated each team member to focus on one user group to expedite the development process and guarantee that each user group received enough attention. Customers who place orders, Chefs/Restaurants who manage their profiles, Admin who manages the website, Deliverers who bring the food products, and Dietitians who provide food guidance are the five sorts of users we agreed on. I was assigned the delivery/deliverers section, so I began doing some research. 
+
 
 # Week 1
 
