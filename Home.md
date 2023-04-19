@@ -1,4 +1,25 @@
 Welcome to the Group6-project wiki!
+# Week 4
+During our meeting this week, our team focused on defining the functional requirements, non-functional requirements, and use cases for our food delivery website. Each team member was assigned a specific user role and was asked to identify the requirements that their assigned user would need from the website. We discussed the following topics:
+
+**Product Requirements**: We identified the key features and capabilities that users would need to place orders, track deliveries, and manage their accounts on the website. These included browsing menus, selecting items, specifying delivery details, viewing order history etc.
+
+**User Interface Requirements**: We discussed how the website should be designed to provide a user-friendly and intuitive experience. We identified key design elements such as clear navigation, simple forms, and visual cues to guide users through the ordering process.
+
+**Usability**: We explored ways to improve the overall usability of the website, including reducing the number of steps required to complete an order, streamlining the checkout process, and providing clear and concise instructions throughout.
+
+**Efficiency**: We discussed how the website should perform efficiently and reliably under various load conditions. We identified key performance requirements such as fast page load times, minimal downtime, and the ability to handle high traffic volumes during peak hours.
+
+**Dependability**: We addressed the importance of ensuring the website is dependable and reliable for users, including strategies for backup and disaster recovery, and measures for detecting and addressing potential issues before they impact users.
+
+**Security**: We explored ways to protect user data and transactions from potential threats, including using secure payment gateways, encrypting sensitive data, and implementing multi-factor authentication.
+
+**Organizational Requirements**: We discussed the infrastructure, staffing, and training needed to operate and maintain the website, including considerations such as hosting, content management, and customer support.
+
+**External Requirements**: We explored the regulatory, ethical, and legislative requirements that may impact the operation of the website, including food safety regulations, environmental sustainability, and taxation and accounting rules.
+
+**User Scenarios/Use Cases**: We described user scenarios and use cases for placing orders, tracking deliveries, and providing feedback. We identified key user flows and activities for each scenario and discussed how the website should support and facilitate these activities.
+
 # Week 3
 During this week, we gathered to discuss the requirements of the system. The discussion focused on identifying the functional, non-functional, and domain requirements of the system to ensure that it meets the needs of the users and the industry standards.
 
