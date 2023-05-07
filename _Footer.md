@@ -1,5 +1,0 @@
-# Week 3 
-
-This week, we held a meeting to discuss the requirements of a system. During our discussion, we focused on identifying the functional, non-functional, and domain requirements of the system to ensure that it meets the needs of the users and industry standards. We discussed the specific features and capabilities that the system needs to have, which were categorized as functional requirements. We also talked about performance, reliability, security, and usability, which were considered non-functional requirements.
-
-Additionally, we delved into the specific requirements that are unique to the particular domain or industry in which the system will be used. We analyzed these domain requirements in detail to ensure that the system is designed to meet the specific needs of the users. Our goal was to have a thorough understanding of all the requirements so that we can build a system that fulfills all of them effectively.
