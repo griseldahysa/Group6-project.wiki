@@ -1,4 +1,29 @@
 Welcome to the Group6-project wiki!
+# Week 7
+During this week, the primary focus was on state diagrams, activity diagrams, and use 
+case diagrams. 
+* We began by discussing the different types of use case diagrams, including 
+behavioral and static. We talked about the importance of proceeding from requirements and 
+user scenarios to ensure that our use cases accurately reflect the needs of our users. 
+* We discussed activity diagrams, which can also be behavioral or static. We emphasized the 
+need to proceed from use case diagrams to ensure that our activity diagrams are aligned with 
+our overall project goals. 
+* We discussed state diagrams, which are dynamic and sensitive 
+to changes in the software state. We emphasized the need to proceed from activity diagrams to 
+ensure that our state diagrams accurately reflect the behavior of our software. 
+
+We emphasized the importance of creating clear, accurate, and comprehensive 
+diagrams to aid in the development and testing of our project. We also discussed the need to 
+collaborate closely with our development team to ensure that our diagrams are aligned with 
+the overall goals and objectives of the project.
+
+> Tasks assigned 
+
+* Griselda, Blerta, and Gesjana will work on activity diagrams. 
+* Melisa, Rea, and Eldi will work on state diagrams. 
+* Enesi will work on use case diagrams.
+
+
 # Week 6
 This week, due to Midterms, there was no progress made.
 
