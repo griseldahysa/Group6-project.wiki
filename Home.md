@@ -1,4 +1,7 @@
 Welcome to the Group6-project wiki!
+# Week 6
+This week, due to Midterms, there was no progress made.
+
 # Week 5
 This week we gathered to discuss the progress of our work and explore ways to improve our 
 coordination and communication. During the meeting, we discussed the importance of having a 
