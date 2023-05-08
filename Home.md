@@ -1,4 +1,12 @@
 Welcome to the Group6-project wiki!
+# Week 5
+This week we gathered to discuss the progress of our work and explore ways to improve our 
+coordination and communication. During the meeting, we discussed the importance of having a 
+consistent look and feel throughout our website. We talked about how this could improve user 
+experience and help build brand recognition. We also shared ideas on how to achieve this goal, 
+such as using a common color palette and standardizing the layout of our pages.
+
+
 # Week 4
 During our meeting this week, our team focused on defining the functional requirements, non-functional requirements, and use cases for our food delivery website. Each team member was assigned a specific user role and was asked to identify the requirements that their assigned user would need from the website. We discussed the following topics:
 
