@@ -1,3 +1,7 @@
+# Week 6 
+
+Midterm week 
+
 # Week 5
 
 During our meeting in the fourth week, our primary focus was assessing the progress we've made in our work. We recognized the significance of maintaining a unified appearance on our website. By ensuring a cohesive visual style, we offer a seamless and user-friendly experience. Visitors should encounter a well-designed interface that evokes confidence. To achieve this objective, we gathered a range of ideas and strategies. One proposal was to adopt a shared color palette aligned with our project guidelines.
