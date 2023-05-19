@@ -1,3 +1,7 @@
+#Week 7 
+
+The main focus of this week's discussions revolved around state diagrams, activity diagrams, and use case diagrams. We explored various types of use case diagrams, highlighting the significance of aligning them with user requirements and scenarios. Activity diagrams were also emphasized, emphasizing the need for coherence with the use case diagrams and overall project objectives. Additionally, we discussed state diagrams, which capture the dynamic nature of software behavior. Throughout the discussions, we emphasized the importance of creating clear and comprehensive diagrams to aid in project development and testing. Collaboration with the development team was also highlighted as crucial to ensure alignment with project goals and objectives.
+Finally we determined the respective tasks of each member of the group for the construction of diagrams, my task is to work with activity diagram, together with my friends Griselda and Blerta.
 # Week 6 
 
 Midterm week 
