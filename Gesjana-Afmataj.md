@@ -1,6 +1,12 @@
+# Week 5
+
+During our meeting in the fourth week, our primary focus was assessing the progress we've made in our work. We recognized the significance of maintaining a unified appearance on our website. By ensuring a cohesive visual style, we offer a seamless and user-friendly experience. Visitors should encounter a well-designed interface that evokes confidence. To achieve this objective, we gathered a range of ideas and strategies. One proposal was to adopt a shared color palette aligned with our project guidelines.
+Furthermore, we explored additional options like implementing consistent typography, ensuring that fonts and text styles remain consistent throughout the site. This approach reinforces a cohesive visual language and reinforces the familiarity of our project.
+
 # Week 4 
 
-During our meeting in fourth week, our team focused on defining the functional and non-functional requirements, as well as user scenarios for our food delivery website. Each team member was assigned a specific user role and identified the requirements that their assigned user would need from the website. We discussed various topics, including product requirements, user interface requirements, usability, efficiency, dependability, security, organizational requirements, and external requirements. We explored ways to improve the website's overall usability, performance, and security while ensuring it meets regulatory, ethical, and legislative requirements. Finally, we described user scenarios and use cases for placing orders, tracking deliveries, and providing feedback
+During our meeting in fourth week, our team focused on defining the functional and non-functional requirements, as well as user scenarios for our food delivery website. Each team member was assigned a specific user role and identified the requirements that their assigned user would need from the website. We discussed various topics, including product requirements, user interface requirements, usability, efficiency, dependability, security, organizational requirements, and external requirements. We explored ways to improve the website's overall usability, performance, and security while ensuring it meets regulatory, ethical, and legislative requirements. 
+Finally, we described user scenarios and use cases for placing orders, tracking deliveries, and providing feedback
 
 # Week 3 
 
