@@ -1,4 +1,4 @@
-#Week 7 
+# Week 7 
 During this week, our main focus revolved around the creation of state diagrams, activity diagrams, and use case diagrams. As part of my task, I was specifically assigned to develop activity diagrams for Customers along with Griselda, outlining their functionalities and the relationships they have with other users. Through the activity diagrams, it is aimed to visually represent the various actions and processes involved in the customer's interactions with the website.
 
 # Week 6
