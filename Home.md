@@ -1,4 +1,7 @@
 Welcome to the Group6-project wiki!
+# Week 8
+The objective of this meeting was to discuss and report on the progress made by the group in completing our assigned tasks for the week. We focused on utilizing diagrams to enhance our collaborative efforts and assigned each member to work on a specific user-based diagram. Each member provided an update on the progress made in completing their respective tasks. The group emphasized the importance of finishing the assigned tasks as soon as possible to stay on schedule. The members actively discussed their diagram creation process, shared best practices, and helped where needed. 
+> Each member will complete their assigned diagram based on the respective user they are working on.
 # Week 7
 During this week, the primary focus was on state diagrams, activity diagrams, and use 
 case diagrams. 
