@@ -1,4 +1,4 @@
-#Week 8 
+# Week 8 
 
 In this meeting, we dedicated our discussions to reviewing and enhancing our codes and diagrams, aiming to strengthen our collaborative efforts. Each team member was assigned a user-related diagram to work on, and we took the opportunity to provide updates on our individual progress in completing the assigned tasks. As part of my contribution, I offered constructive feedback on everyone's work and presented my own work to the group, seeking ways to improve both the code and the diagrams or sketches. The group collectively emphasized the significance of timely completion of the assigned tasks to ensure adherence to the established timeline. Throughout the meeting, I actively participated in discussions regarding different diagramming approaches, shared valuable insights, and willingly extended assistance whenever required.
 
