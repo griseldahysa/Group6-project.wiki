@@ -1,3 +1,10 @@
+# **Week 7**
+Throughout the course of this week, our primary emphasis was placed on the development of state diagrams, activity diagrams, and use case diagrams. My assigned task involved collaborating with Griselda to create activity diagrams specifically for Customers, outlining their functionalities and their interactions with other users. The objective of these activity diagrams is to provide a visual representation of the diverse actions and processes involved in customers' interactions with the website.
+# **Week 6**
+MIDTERM WEEK
+# **Week 5**
+During the current week, our team convened to assess the progress of our work and devise approaches to improve coordination and communication. The focal point of the meeting was to highlight the importance of maintaining a cohesive appearance across our website. We engaged in a detailed conversation about the significance of employing a consistent color palette throughout the site and establishing standardized page layouts. This effort is crucial for forging a unified visual identity, enabling users to navigate the website with ease and familiarity.
+
 # **Week 4**
 During our recent meeting, our team focused on defining the requirements and use cases for our food delivery website. We assigned each team member a specific user role and identified the key features and capabilities needed for users to place orders, track deliveries, and manage their accounts. We also discussed the website's user interface, usability, efficiency, dependability, security, organizational, and external requirements. Additionally, we described user scenarios and use cases for placing orders, tracking deliveries, and providing feedback. Through this comprehensive discussion, we aim to ensure that the website is designed to meet the needs of our users and is in compliance with industry standards and regulations.
 
