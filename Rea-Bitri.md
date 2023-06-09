@@ -23,3 +23,12 @@ This week we finalized the requirements for our part of the project:
 • The "Client Progress" menu  
 • The "Generate Meal Plan" menu  
 Contact support 
+
+# **Week 5**
+This week, our team came together to evaluate the progress of our work and discuss strategies for improving coordination and communication. The meeting primarily revolved around the importance of maintaining a consistent visual identity on our website. We delved into a conversation about the significance of implementing a unified color palette throughout the site and standardizing page layouts. These efforts are crucial in creating a cohesive visual experience, allowing users to navigate our website with familiarity.
+
+# **Week 6**
+MIDTERM EXAMS
+
+# **Week 7**
+This week, our main focus centered around the creation of state diagrams, activity diagrams, and use case diagrams. Within my assigned responsibilities, I was specifically tasked with developing activity diagrams for Customers alongside Griselda. These diagrams aim to outline the functionalities and relationships that Customers have with other users, visually representing the various actions and processes involved in their interactions with the website.
