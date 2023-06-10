@@ -1,3 +1,29 @@
+#Week 8
+Finalized the project! 
+#Week 7
+This week, we concentrated on creating state diagrams, activity diagrams, and use case diagrams. 
+I was explicitly entrusted with producing activity diagrams for Delivery. 
+These diagrams try to visually show the many actions and processes involved in Customers' 
+interactions with the website,
+ as well as the functionalities and relationships that they have with other users.
+#Week 6
+midterm exams - I prepared the report I submitted in google classroom.
+
+#Week 5
+This week, our team met to assess our success and explore methods 
+for enhancing collaboration and communication. 
+The meeting centered on the need of having a consistent visual identity on our website. 
+We talked about the importance of using a consistent color palette throughout 
+the site and standardizing page layouts. These efforts are critical in establishing 
+a unified aesthetic experience that allows consumers to explore our website with ease.
+# Week 4
+I completed the requirements for my portion of the project this week:
+
+• The menu "My Profile"
+• The menu "My Clients"
+
+• "Add Client" menu • "Update Order" and feedbacks 
+Please contact customer service.
 # Week 3
 During week three of our food delivery website project, we focused on identifying the requirements for the Deliverer user group. The requirements I came up with are:
 
