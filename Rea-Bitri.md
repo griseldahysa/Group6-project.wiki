@@ -32,3 +32,6 @@ MIDTERM EXAMS
 
 # **Week 7**
 This week, our main focus centered around the creation of state diagrams, activity diagrams, and use case diagrams. Within my assigned responsibilities, I was specifically tasked with developing activity diagrams for Customers alongside Griselda. These diagrams aim to outline the functionalities and relationships that Customers have with other users, visually representing the various actions and processes involved in their interactions with the website.
+
+# **Week 8**
+we worked on the final idea of the project and looked for changes or improvements. Overall everything looked great and as expected since the beginning. 
