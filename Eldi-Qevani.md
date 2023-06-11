@@ -1,5 +1,5 @@
 # Week 8
-Finalized the project! 
+Finally I finalized the project! And we're ready to present it :) 
 
 #Week 7
 This week, we concentrated on creating state diagrams, activity diagrams, and use case diagrams. 
